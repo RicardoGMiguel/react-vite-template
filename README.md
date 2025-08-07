@@ -1,6 +1,6 @@
-# Exy-exoesqueleto | Front-end React
+# React Vite template
 
-Repositório para código fonte da aplicação front-end do projeto Exy-exoesqueleto.
+Repositório para código fonte da aplicação template front-end.
 
 `React -v 18.2` utilizando a ferramenta `Vite -v 4.3`.
 
